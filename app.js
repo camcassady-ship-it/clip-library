@@ -467,26 +467,41 @@ function indexData(data){
   }
 }
 function watchNowPlays(){
-  const notes=PLAYS.filter(p=>p.coach_notes&&p.coach_notes.length);
-  const seen=new Set(notes.map(p=>p.id));
-  const standout=[];
+  const picked=[];
+  const seen=new Set();
+  const covered=new Set();
+  const score=(play)=>{
+    let n=0;
+    for(const pos of uniquePos(play))if(!covered.has(pos))n++;
+    return n;
+  };
+  const take=(play)=>{
+    if(!play||seen.has(play.id))return;
+    picked.push(play);seen.add(play.id);
+    for(const pos of uniquePos(play))covered.add(pos);
+  };
   for(const c of DATA.categories){
-    const ps=c.plays.filter(p=>p.source&&!seen.has(p.id));
-    if(ps[0]){standout.push(ps[0]);seen.add(ps[0].id)}
-    if(ps[1]&&standout.length<16){standout.push(ps[1]);seen.add(ps[1].id)}
+    const pool=c.plays.filter(p=>p.source);
+    const choices=pool.length?pool:c.plays;
+    let best=choices[0];
+    for(const p of choices)if(score(p)>score(best))best=p;
+    take(best);
   }
-  return notes.concat(standout);
+  return picked;
+}
+function posChips(play,cls){
+  const chips=$('div',{class:cls||'card-pos'});
+  for(const pos of uniquePos(play))chips.append($('span',{class:'pos-chip','data-pos':pos,text:pos}));
+  return chips;
 }
 function cardEl(play,playlist,label){
   const art=$('div',{class:'card-art'},$('img',{src:play.poster,alt:'',loading:'lazy',decoding:'async'}));
-  if(play.coach_notes&&play.coach_notes.length)art.append($('span',{class:'card-notes',text:'NOTES'}));
+  const type=$('p',{class:'card-type',text:play.categoryName});
   const kicker=$('div',{class:'card-kicker'},document.createTextNode(play.id));
   if(play.pfp_type)kicker.append($('em',{class:'src-badge pfp',text:play.pfp_type.toUpperCase()}));
   if(play.source)kicker.append($('em',{class:'src-badge',text:'POSTSEASON 2026'}));
-  const chips=$('div',{class:'card-pos'});
-  for(const pos of uniquePos(play))chips.append($('span',{class:'pos-chip','data-pos':pos,text:pos}));
   return $('button',{type:'button',class:'card',onclick:()=>openPlay(play.id,playlist,label)},
-    art,$('div',{class:'card-body'},kicker,$('h3',{text:play.title}),chips));
+    art,$('div',{class:'card-body'},type,kicker,$('h3',{text:play.title}),posChips(play)));
 }
 function railEl(plays,label){
   const rail=$('div',{class:'rail'});
@@ -508,7 +523,7 @@ function renderBrowse(){
   if(!isFiltered()){
     const watch=watchNowPlays();
     const head=$('div',{class:'watch-head'},
-      $('div',{},$('h2',{text:'Watch Now'}),$('p',{text:"Coach Cassady's Notes and standout Postseason 2026 plays"})),
+      $('div',{},$('h2',{text:'Watch Now'}),$('p',{text:'Postseason 2026 highlights across play types and positions'})),
       $('button',{type:'button',class:'random-btn',text:'Random Play',onclick:()=>openRandom()})
     );
     main.append($('section',{class:'watch',id:'watch-now'},head,railEl(watch,'Watch Now')));
@@ -600,13 +615,13 @@ function renderPlayer(){
   body.textContent='';
   const {media,side,st}=makePlayer(play);
   PLAYER=st;
-  if(play.coach_notes&&play.coach_notes.length)side.append($('h4',{text:"COACH CASSADY'S NOTES"}),$('ul',{class:'notes'},...play.coach_notes.map(n=>$('li',{text:n}))));
   if(play.situation)side.append($('p',{class:'players',text:'Situation: '+play.situation}));
   if(play.official_play)side.append($('p',{class:'players',text:'Official: '+play.official_play}));
   side.append($('p',{class:'players',text:'Players: '+play.players}));
   const kick=$('p',{class:'kicker'},document.createTextNode(play.id+' '),play.pfp_type?$('em',{class:'src-badge pfp',text:play.pfp_type.toUpperCase()}):null,play.source?$('em',{class:'src-badge',text:play.source.toUpperCase()}):null,$('span',{text:' · '+play.game+' · '+play.date}));
+  const meta=$('div',{class:'play-meta'},$('p',{class:'play-type',text:play.categoryName}),posChips(play,'play-pos'));
   body.append($('article',{class:'play',id:play.id.toLowerCase()},
-    $('div',{class:'play-head'},kick,$('h3',{id:'player-title',text:play.title}),$('p',{class:'desc',text:play.description})),
+    $('div',{class:'play-head'},meta,kick,$('h3',{id:'player-title',text:play.title}),$('p',{class:'desc',text:play.description})),
     media,side));
   const idx=currentIndex();
   const step=document.getElementById('player-step');
@@ -769,7 +784,7 @@ function wireEdit(){
 
 wireEdit();
 wireBrowse();
-fetch('clips.json?v=1798133800',{cache:'no-store'}).then(r=>r.json()).then(data=>{
+fetch('clips.json?v=1798134300',{cache:'no-store'}).then(r=>r.json()).then(data=>{
   snapshotOriginals(data);
   applyStoredEdits(data);
   DATA=data;indexData(data);fillSituationMenu();
