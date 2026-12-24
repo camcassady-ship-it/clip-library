@@ -1,17 +1,32 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#202020">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#141210">
 <title>Byrd Baseball | Clip Library: Position Replays</title>
 <meta name="description" content="Byrd Baseball clip library: 132 plays by situation: double plays, PFPs (pitcher fielding plays), slow rollers, backhand and range, relays and cutoffs, outfield assists, first base throws, 1B picks and stretches, catcher throw-downs, bunt defense, pickoffs and rundowns, tag plays, infield-in, and throws home. Replay each position's part of the play, in slow motion.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=1798124810"><script src="app.js?v=1798124810" defer></script>
+<link rel="stylesheet" href="style.css?v=1798132800"><script src="app.js?v=1798132800" defer></script>
 </head>
 <body>
 <a class="skip" href="#plays">Skip to plays</a>
-<header class="topbar"><a href="#top" class="brand"><span class="brandmark">BYRD</span><span>BASEBALL</span></a><span class="top-meta">CLIP LIBRARY</span></header>
+<header class="topbar" id="top">
+  <a href="#top" class="brand" id="brand-home"><span class="brandmark">BYRD</span><span>BASEBALL</span></a>
+  <span class="top-meta">CLIP LIBRARY</span>
+  <button type="button" class="help-btn" id="help-btn" aria-expanded="false" aria-controls="help-pop" aria-label="How to use the clip library">?</button>
+  <div class="help-pop" id="help-pop" hidden>
+    <p class="help-kicker">POSITION REPLAYS</p>
+    <p>Pick a play. Tap a position to replay <strong>just his part</strong>. Use 0.5× or 0.25× to slow it down, and Loop to watch it again and again.</p>
+    <ol>
+      <li><b>Full play</b> plays the whole clip.</li>
+      <li><b>Position buttons</b> (like <span class="pos-chip" data-pos="SS">SS</span>) play only that player's piece.</li>
+      <li>The bars under the video show who has the ball when. Tap a bar to replay it.</li>
+      <li>Plays marked <em class="src-badge">POSTSEASON 2026</em> are from this October.</li>
+    </ol>
+    <p class="help-tip">Tap a position at the top to turn the library into that player's film room. Search or pick a Situation to jump straight to a play.</p>
+  </div>
+</header>
 <div id="edit-bar" class="edit-bar" hidden>
-  <p><strong>Editing segments.</strong> Pause the video at the right moment, then set start and end for each fielder. Changes stay on this device until you copy them.</p>
+  <p><strong>Editing segments.</strong> Open a play, pause the video at the right moment, then set start and end for each fielder. Changes stay on this device until you copy them.</p>
   <div class="edit-bar-actions">
     <button type="button" id="edit-copy">Copy my changes</button>
     <button type="button" id="edit-clear" class="danger">Clear all my changes</button>
@@ -24,22 +39,50 @@
   <textarea id="edit-fallback-text" readonly rows="8"></textarea>
   <button type="button" id="edit-fallback-close">Hide</button>
 </div>
-<section class="intro" id="top">
-  <p class="eyebrow">CLIP LIBRARY · 132 PLAYS BY SITUATION</p>
-  <h1>Position Replays</h1>
-  <p class="start-line">Pick a play. Tap a position to replay <strong>just his part</strong>. Use 0.5× or 0.25× to slow it down, and Loop to watch it again and again.</p>
-  <ol class="how">
-    <li><b>Full play</b> plays the whole clip.</li>
-    <li><b>Position buttons</b> (like <span class="pos-chip" data-pos="SS">SS</span> field &amp; feed) play only that player's piece.</li>
-    <li>The bars under the video show who has the ball when. Tap a bar to replay it.</li>
-    <li>Plays marked <em class="src-badge">POSTSEASON 2026</em> are from this October.</li>
-  </ol>
-</section>
-<nav class="cat-nav" id="cat-nav" aria-label="Categories"></nav>
+<div class="filters" id="filters">
+  <div class="pos-row" id="pos-row" role="toolbar" aria-label="Filter by position">
+    <button type="button" class="pos-btn" data-pos="All" aria-pressed="true">All</button>
+    <button type="button" class="pos-btn" data-pos="P" aria-pressed="false">P</button>
+    <button type="button" class="pos-btn" data-pos="C" aria-pressed="false">C</button>
+    <button type="button" class="pos-btn" data-pos="1B" aria-pressed="false">1B</button>
+    <button type="button" class="pos-btn" data-pos="2B" aria-pressed="false">2B</button>
+    <button type="button" class="pos-btn" data-pos="SS" aria-pressed="false">SS</button>
+    <button type="button" class="pos-btn" data-pos="3B" aria-pressed="false">3B</button>
+    <button type="button" class="pos-btn" data-pos="OF" aria-pressed="false">OF</button>
+  </div>
+  <div class="find-row">
+    <label class="search-wrap">
+      <span class="sr-only">Search plays</span>
+      <input type="search" id="search" placeholder="Search plays, players, teams…" autocomplete="off" enterkeyhint="search">
+    </label>
+    <label class="sit-wrap">
+      <span class="sr-only">Situation</span>
+      <select id="situation" aria-label="Situation">
+        <option value="">Situation</option>
+      </select>
+    </label>
+    <button type="button" class="clear-btn" id="clear-filters" hidden>Clear</button>
+  </div>
+</div>
 <main id="plays" tabindex="-1"><p class="loading">Loading plays…</p></main>
 <footer><span>BYRD BASEBALL</span><p>Coach Cameron Cassady · William Byrd High School Baseball</p><small>Clips: MLB via Baseball Savant, for team instruction.</small><a href="?edit=1" class="edit-toggle" id="edit-toggle">Edit segments</a></footer>
 <div id="edit-dock" class="edit-dock" hidden>
   <span id="edit-dock-count">No changes</span>
   <button type="button" id="edit-dock-copy">Copy my changes</button>
+</div>
+<div class="player-root" id="player-root" hidden>
+  <div class="player-backdrop" id="player-backdrop"></div>
+  <div class="player-sheet" id="player-sheet" role="dialog" aria-modal="true" aria-labelledby="player-title">
+    <div class="player-bar">
+      <button type="button" class="player-close" id="player-close" aria-label="Close player">Close</button>
+      <p class="player-step" id="player-step"></p>
+      <button type="button" class="player-share" id="player-share">Share</button>
+    </div>
+    <div class="player-body" id="player-body"></div>
+    <div class="player-nav">
+      <button type="button" id="player-prev">Prev Play</button>
+      <button type="button" id="player-next">Next Play</button>
+    </div>
+  </div>
 </div>
 </body></html>
