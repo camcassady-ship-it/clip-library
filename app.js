@@ -769,7 +769,7 @@ function wireEdit(){
 
 wireEdit();
 wireBrowse();
-fetch('clips.json?v=1798132800',{cache:'no-store'}).then(r=>r.json()).then(data=>{
+fetch('clips.json?v=1798133800',{cache:'no-store'}).then(r=>r.json()).then(data=>{
   snapshotOriginals(data);
   applyStoredEdits(data);
   DATA=data;indexData(data);fillSituationMenu();
