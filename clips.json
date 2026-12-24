@@ -368,6 +368,110 @@
       }
      ],
      "source": "Postseason 2026"
+    },
+    {
+     "id": "DP09",
+     "title": "6-4-3 DP",
+     "game": "MIL @ LAD",
+     "date": "Oct 15, 2026 · LCS",
+     "players": "Will Smith, Cooper Pratt, Brice Turang, Jake Bauers",
+     "description": "Will Smith grounds into a double play, shortstop Cooper Pratt to second baseman Brice Turang to first baseman Jake Bauers. Freddie Freeman out at 2nd. Will Smith out at 1st.",
+     "coach_notes": [],
+     "video": "clips/DP09.mp4",
+     "poster": "posters/DP09.jpg",
+     "duration": 11.24,
+     "segments": [
+      {
+       "pos": "SS",
+       "label": "SS: field & feed 2B",
+       "start": 4.2,
+       "end": 5.6,
+       "confidence": "medium",
+       "note": "Wide shot; SS is small in frame."
+      },
+      {
+       "pos": "2B",
+       "label": "2B: receive, turn & throw",
+       "start": 5.6,
+       "end": 7.0,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 7.2,
+       "end": 8.6,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
+     "id": "DP10",
+     "title": "4-3 DP (2B tags runner, throws to 1B)",
+     "game": "TB @ CLE",
+     "date": "Oct 18, 2026 · LCS",
+     "players": "Ben Williamson, Travis Bazzana, Nathaniel Lowe",
+     "description": "Ben Williamson grounds into a double play, second baseman Travis Bazzana to first baseman Nathaniel Lowe. Liam Hicks out at 2nd. Ben Williamson out at 1st.",
+     "coach_notes": [],
+     "video": "clips/DP10.mp4",
+     "poster": "posters/DP10.jpg",
+     "duration": 11.54,
+     "segments": [
+      {
+       "pos": "2B",
+       "label": "2B: field, tag runner & throw to 1B",
+       "start": 4.4,
+       "end": 7.0,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 7.2,
+       "end": 8.6,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
+     "id": "DP11",
+     "title": "4-6-3 DP",
+     "game": "TB @ CLE",
+     "date": "Oct 18, 2026 · LCS",
+     "players": "Patrick Bailey, Ben Williamson, Taylor Walls, Jonathan Aranda",
+     "description": "Patrick Bailey grounds into a double play, second baseman Ben Williamson to shortstop Taylor Walls to first baseman Jonathan Aranda. Nathaniel Lowe out at 2nd. Patrick Bailey out at 1st.",
+     "coach_notes": [],
+     "video": "clips/DP11.mp4",
+     "poster": "posters/DP11.jpg",
+     "duration": 10.92,
+     "segments": [
+      {
+       "pos": "2B",
+       "label": "2B: field & feed SS",
+       "start": 4.4,
+       "end": 6.0,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "SS",
+       "label": "SS: receive, turn & throw",
+       "start": 5.8,
+       "end": 7.4,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 7.6,
+       "end": 9.0,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
     }
    ]
   },
@@ -833,6 +937,152 @@
       }
      ],
      "source": "Postseason 2026"
+    },
+    {
+     "id": "SLW07",
+     "title": "3B charge",
+     "game": "LAD @ ATL",
+     "date": "Oct 7, 2026 · Division Series",
+     "players": "Lane Thomas, Max Muncy, Freddie Freeman",
+     "description": "Lane Thomas grounds out, third baseman Max Muncy to first baseman Freddie Freeman.",
+     "coach_notes": [],
+     "video": "clips/SLW07.mp4",
+     "poster": "posters/SLW07.jpg",
+     "duration": 10.62,
+     "segments": [
+      {
+       "pos": "3B",
+       "label": "3B: charge & throw on the run",
+       "start": 4.4,
+       "end": 6.6,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 6.6,
+       "end": 8.0,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
+     "id": "SLW08",
+     "title": "2B charge",
+     "game": "NYY @ TB",
+     "date": "Oct 5, 2026 · Division Series",
+     "players": "Jazz Chisholm Jr., Richie Palacios, Jonathan Aranda",
+     "description": "Jazz Chisholm Jr. grounds out, second baseman Richie Palacios to first baseman Jonathan Aranda.",
+     "coach_notes": [],
+     "video": "clips/SLW08.mp4",
+     "poster": "posters/SLW08.jpg",
+     "duration": 11.01,
+     "segments": [
+      {
+       "pos": "2B",
+       "label": "2B: charge & quick throw",
+       "start": 4.4,
+       "end": 6.8,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 6.8,
+       "end": 8.4,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
+     "id": "SLW09",
+     "title": "P/C charge",
+     "game": "CWS @ STL",
+     "date": "Sep 12, 2026 · Regular season",
+     "players": "Alec Burleson, Kyle Teel, Munetaka Murakami",
+     "description": "Alec Burleson grounds out, catcher Kyle Teel to first baseman Munetaka Murakami.",
+     "coach_notes": [],
+     "video": "clips/SLW09.mp4",
+     "poster": "posters/SLW09.jpg",
+     "duration": 11.03,
+     "segments": [
+      {
+       "pos": "C",
+       "label": "C: pounce & throw",
+       "start": 4.4,
+       "end": 6.4,
+       "confidence": "medium",
+       "note": "Wide shot; catcher is small in frame."
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 6.4,
+       "end": 8.0,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "id": "SLW10",
+     "title": "3B charge",
+     "game": "CWS @ HOU",
+     "date": "Sep 29, 2026 · Wild Card",
+     "players": "Yordan Alvarez, Miguel Vargas, Munetaka Murakami",
+     "description": "Yordan Alvarez grounds out, third baseman Miguel Vargas to first baseman Munetaka Murakami.",
+     "coach_notes": [],
+     "video": "clips/SLW10.mp4",
+     "poster": "posters/SLW10.jpg",
+     "duration": 11.07,
+     "segments": [
+      {
+       "pos": "3B",
+       "label": "3B: charge & throw on the run",
+       "start": 4.4,
+       "end": 6.8,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 6.8,
+       "end": 8.2,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
+     "id": "SLW11",
+     "title": "SS charge",
+     "game": "TB @ MIL",
+     "date": "Oct 23, 2026 · World Series",
+     "players": "David Hamilton, Taylor Walls, Jonathan Aranda",
+     "description": "David Hamilton grounds out, shortstop Taylor Walls to first baseman Jonathan Aranda. Cooper Pratt to 2nd.",
+     "coach_notes": [],
+     "video": "clips/SLW11.mp4",
+     "poster": "posters/SLW11.jpg",
+     "duration": 10.77,
+     "segments": [
+      {
+       "pos": "SS",
+       "label": "SS: charge & throw on the run",
+       "start": 4.4,
+       "end": 6.8,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 6.8,
+       "end": 8.2,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
     }
    ]
   },
@@ -894,6 +1144,63 @@
        "label": "1B: receive at the bag",
        "start": 7.0,
        "end": 8.5,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "id": "RNG10",
+     "title": "SS diving stop",
+     "game": "MIL @ SD",
+     "date": "Oct 7, 2026 · Division Series",
+     "players": "Fernando Tatis Jr., Cooper Pratt, Jake Bauers",
+     "description": "Fernando Tatis Jr. grounds out, shortstop Cooper Pratt to first baseman Jake Bauers.",
+     "coach_notes": [],
+     "video": "clips/RNG10.mp4",
+     "poster": "posters/RNG10.jpg",
+     "duration": 10.99,
+     "segments": [
+      {
+       "pos": "SS",
+       "label": "SS: dive, recover & throw",
+       "start": 4.3,
+       "end": 6.8,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 6.8,
+       "end": 8.2,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
+     "id": "RNG11",
+     "title": "2B spinning play",
+     "game": "MIN @ CWS",
+     "date": "Sep 5, 2026 · Regular season",
+     "players": "Ryan Kreidler, Chase Meidroth, Munetaka Murakami",
+     "description": "Ryan Kreidler grounds out, second baseman Chase Meidroth to first baseman Munetaka Murakami.",
+     "coach_notes": [],
+     "video": "clips/RNG11.mp4",
+     "poster": "posters/RNG11.jpg",
+     "duration": 10.71,
+     "segments": [
+      {
+       "pos": "2B",
+       "label": "2B: range, spin & throw",
+       "start": 4.3,
+       "end": 6.8,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: receive at the bag",
+       "start": 6.8,
+       "end": 8.2,
        "confidence": "high"
       }
      ]
@@ -1250,6 +1557,79 @@
       }
      ],
      "source": "Postseason 2026"
+    },
+    {
+     "id": "REL08",
+     "title": "Relay home",
+     "game": "LAA @ PIT",
+     "date": "Sep 6, 2026 · Regular season",
+     "players": "Mike Trout, Oneil Cruz, Brandon Lowe, Henry Davis, Zach Neto",
+     "description": "Mike Trout doubles (22) on a line drive to center fielder Oneil Cruz. Zach Neto out at home on the throw, center fielder Oneil Cruz to second baseman Brandon Lowe to catcher Henry Davis.",
+     "coach_notes": [],
+     "video": "clips/REL08.mp4",
+     "poster": "posters/REL08.jpg",
+     "duration": 17.43,
+     "segments": [
+      {
+       "pos": "CF",
+       "label": "CF: field at the wall & throw",
+       "start": 7.2,
+       "end": 10.4,
+       "confidence": "high"
+      },
+      {
+       "pos": "2B",
+       "label": "2B: relay home",
+       "start": 11.0,
+       "end": 12.8,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "C",
+       "label": "C: receive & tag",
+       "start": 13.2,
+       "end": 14.8,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "id": "REL11",
+     "title": "Relay 3rd",
+     "game": "KC @ PIT",
+     "date": "Sep 18, 2026 · Regular season",
+     "players": "Maikel Garcia, Ronny Simon, Brandon Lowe, Nick Gonzales",
+     "description": "Maikel Garcia doubles (19) on a line drive to right fielder Ronny Simon. Bobby Witt Jr. scores. Vinnie Pasquantino scores. Maikel Garcia out at 3rd on the throw, right fielder Ronny Simon to second baseman Brandon Lowe to third baseman Nick Gonzales.",
+     "coach_notes": [],
+     "video": "clips/REL11.mp4",
+     "poster": "posters/REL11.jpg",
+     "duration": 19.04,
+     "segments": [
+      {
+       "pos": "RF",
+       "label": "RF: field at the wall & throw",
+       "start": 6.2,
+       "end": 12.2,
+       "confidence": "medium",
+       "note": "Camera cuts away while the ball is in the air; RF fielding and the throw are shown at the wall."
+      },
+      {
+       "pos": "2B",
+       "label": "2B: relay to 3B",
+       "start": 12.2,
+       "end": 14.6,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "3B",
+       "label": "3B: receive & tag",
+       "start": 14.4,
+       "end": 16.0,
+       "confidence": "high"
+      }
+     ]
     }
    ]
   },
@@ -2076,6 +2456,36 @@
      ]
     },
     {
+     "id": "1B10",
+     "title": "3-1 feed to covering P",
+     "game": "MIL @ TB",
+     "date": "Oct 28, 2026 · World Series",
+     "players": "Richie Palacios, Jake Bauers, Abner Uribe",
+     "description": "Richie Palacios grounds out, first baseman Jake Bauers to pitcher Abner Uribe. Chandler Simpson to 3rd.",
+     "coach_notes": [],
+     "video": "clips/1B10.mp4",
+     "poster": "posters/1B10.jpg",
+     "duration": 10.49,
+     "segments": [
+      {
+       "pos": "1B",
+       "label": "1B: range & underhand feed",
+       "start": 4.5,
+       "end": 6.6,
+       "confidence": "high"
+      },
+      {
+       "pos": "P",
+       "label": "P: cover 1B & receive",
+       "start": 5.4,
+       "end": 7.6,
+       "confidence": "medium",
+       "note": "Wide shot."
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
      "id": "1B09",
      "title": "Long throw (SS)",
      "game": "STL @ COL",
@@ -2102,6 +2512,35 @@
        "confidence": "high"
       }
      ]
+    },
+    {
+     "id": "1B11",
+     "title": "Long throw (SS)",
+     "game": "PHI @ ATL",
+     "date": "Sep 30, 2026 · Wild Card",
+     "players": "Mauricio Dubón, Trea Turner, Alec Bohm",
+     "description": "Mauricio Dubón grounds out, shortstop Trea Turner to first baseman Alec Bohm.",
+     "coach_notes": [],
+     "video": "clips/1B11.mp4",
+     "poster": "posters/1B11.jpg",
+     "duration": 10.34,
+     "segments": [
+      {
+       "pos": "SS",
+       "label": "SS: field & long throw",
+       "start": 4.4,
+       "end": 6.6,
+       "confidence": "high"
+      },
+      {
+       "pos": "1B",
+       "label": "1B: stretch & receive",
+       "start": 6.6,
+       "end": 8.2,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
     }
    ]
   },
@@ -2620,6 +3059,64 @@
        "label": "3B: cover 3rd & receive for the force",
        "start": 5.8,
        "end": 7.5,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "id": "BNT10",
+     "title": "Lead runner at 2nd (P to 2B)",
+     "game": "PIT @ DET",
+     "date": "Sep 25, 2026 · Regular season",
+     "players": "Hao-Yu Lee, Evan Sisk, Brandon Lowe",
+     "description": "Hao-Yu Lee ground bunts into a force out, pitcher Evan Sisk to second baseman Brandon Lowe. Max Clark out at 2nd. Hao-Yu Lee to 1st.",
+     "coach_notes": [],
+     "video": "clips/BNT10.mp4",
+     "poster": "posters/BNT10.jpg",
+     "duration": 10.22,
+     "segments": [
+      {
+       "pos": "P",
+       "label": "P: charge, field & throw to 2B",
+       "start": 4.2,
+       "end": 6.2,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "2B",
+       "label": "2B: cover 2B & receive for the force",
+       "start": 5.8,
+       "end": 7.5,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "id": "BNT11",
+     "title": "Lead runner at 2nd (P to SS)",
+     "game": "MIL @ PHI",
+     "date": "Sep 23, 2026 · Regular season",
+     "players": "Christian Yelich, Tanner Banks, Trea Turner",
+     "description": "Christian Yelich ground bunts into a force out, pitcher Tanner Banks to shortstop Trea Turner. Joey Ortiz out at 2nd. Christian Yelich to 1st.",
+     "coach_notes": [],
+     "video": "clips/BNT11.mp4",
+     "poster": "posters/BNT11.jpg",
+     "duration": 13.31,
+     "segments": [
+      {
+       "pos": "P",
+       "label": "P: charge, field & throw to 2B",
+       "start": 4.2,
+       "end": 6.4,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "SS",
+       "label": "SS: cover 2B & receive for the force",
+       "start": 6.0,
+       "end": 7.8,
        "confidence": "high"
       }
      ]
@@ -3177,6 +3674,34 @@
        "confidence": "high"
       }
      ]
+    },
+    {
+     "id": "PKO12",
+     "title": "Pickoff caught stealing 3B",
+     "game": "NYM @ TEX",
+     "date": "Sep 24, 2026 · Regular season",
+     "players": "Luis Torrens, Marcus Semien, Jake Burger",
+     "description": "Jake Burger picked off and caught stealing 3rd base, catcher Luis Torrens to second baseman Marcus Semien.",
+     "coach_notes": [],
+     "video": "clips/PKO12.mp4",
+     "poster": "posters/PKO12.jpg",
+     "duration": 13.07,
+     "segments": [
+      {
+       "pos": "C",
+       "label": "C: receive & throw to 2B",
+       "start": 4.6,
+       "end": 6.1,
+       "confidence": "high"
+      },
+      {
+       "pos": "2B",
+       "label": "2B: receive, chase & tag",
+       "start": 6.2,
+       "end": 10.6,
+       "confidence": "high"
+      }
+     ]
     }
    ]
   },
@@ -3441,6 +3966,35 @@
        "label": "3B: receive & tag",
        "start": 4.2,
        "end": 5.8,
+       "confidence": "high"
+      }
+     ],
+     "source": "Postseason 2026"
+    },
+    {
+     "id": "TAG08",
+     "title": "Caught stealing 2B",
+     "game": "TB @ CLE",
+     "date": "Oct 15, 2026 · LCS",
+     "players": "José Ramírez, Liam Hicks, Taylor Walls",
+     "description": "José Ramírez caught stealing 2nd base, catcher Liam Hicks to shortstop Taylor Walls.",
+     "coach_notes": [],
+     "video": "clips/TAG08.mp4",
+     "poster": "posters/TAG08.jpg",
+     "duration": 9.73,
+     "segments": [
+      {
+       "pos": "C",
+       "label": "C: receive & throw to 2B",
+       "start": 3.2,
+       "end": 4.6,
+       "confidence": "high"
+      },
+      {
+       "pos": "SS",
+       "label": "SS: receive & tag",
+       "start": 4.6,
+       "end": 6.2,
        "confidence": "high"
       }
      ],
@@ -3711,6 +4265,137 @@
       }
      ],
      "source": "Postseason 2026"
+    },
+    {
+     "id": "INF07",
+     "title": "Out at home (2B to C)",
+     "game": "CLE @ BOS",
+     "date": "Sep 22, 2026 · Regular season",
+     "players": "David Fry, Andruw Monasterio, Adley Rutschman, Chase DeLauter",
+     "description": "David Fry reaches on a fielder's choice out, second baseman Andruw Monasterio to catcher Adley Rutschman. Chase DeLauter out at home. Angel Martínez to 3rd.",
+     "coach_notes": [],
+     "video": "clips/INF07.mp4",
+     "poster": "posters/INF07.jpg",
+     "duration": 17.89,
+     "segments": [
+      {
+       "pos": "2B",
+       "label": "2B: field & throw home",
+       "start": 4.3,
+       "end": 6.2,
+       "confidence": "medium",
+       "note": "Wide shot; 2B is small in frame."
+      },
+      {
+       "pos": "C",
+       "label": "C: receive & tag",
+       "start": 5.8,
+       "end": 7.6,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "id": "INF09",
+     "title": "Out at home (1B to C, rundown)",
+     "game": "CWS @ KC",
+     "date": "Sep 23, 2026 · Regular season",
+     "players": "Andrew Benintendi, Vinnie Pasquantino, Carter Jensen, Maikel Garcia, Seth Lugo, Miguel Vargas",
+     "description": "Andrew Benintendi reaches on a fielder's choice out, first baseman Vinnie Pasquantino to catcher Carter Jensen to third baseman Maikel Garcia to pitcher Seth Lugo. Miguel Vargas out at home. Munetaka Murakami to 3rd. Andrew Benintendi to 2nd.",
+     "coach_notes": [],
+     "video": "clips/INF09.mp4",
+     "poster": "posters/INF09.jpg",
+     "duration": 14.82,
+     "segments": [
+      {
+       "pos": "1B",
+       "label": "1B: field & throw home",
+       "start": 4.3,
+       "end": 6.5,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "C",
+       "label": "C: receive & throw to 3B",
+       "start": 6.4,
+       "end": 7.8,
+       "confidence": "high"
+      },
+      {
+       "pos": "3B",
+       "label": "3B: receive, run him back & throw home",
+       "start": 7.6,
+       "end": 10.4,
+       "confidence": "medium",
+       "note": "Wide shot."
+      },
+      {
+       "pos": "P",
+       "label": "P: cover home, receive & tag",
+       "start": 10.2,
+       "end": 12.0,
+       "confidence": "medium",
+       "note": "Crowded play at the plate."
+      }
+     ]
+    },
+    {
+     "id": "INF10",
+     "title": "Out at home (3B to C)",
+     "game": "CLE @ BOS",
+     "date": "Sep 22, 2026 · Regular season",
+     "players": "David Fry, Caleb Durbin, Adley Rutschman, Jo Adell",
+     "description": "David Fry reaches on a fielder's choice out, third baseman Caleb Durbin to catcher Adley Rutschman. Jo Adell out at home.",
+     "coach_notes": [],
+     "video": "clips/INF10.mp4",
+     "poster": "posters/INF10.jpg",
+     "duration": 9.7,
+     "segments": [
+      {
+       "pos": "3B",
+       "label": "3B: field & throw home",
+       "start": 4.2,
+       "end": 6.0,
+       "confidence": "high"
+      },
+      {
+       "pos": "C",
+       "label": "C: receive & tag",
+       "start": 5.6,
+       "end": 7.4,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "id": "INF11",
+     "title": "Out at home (SS to C)",
+     "game": "BOS @ TB",
+     "date": "Sep 19, 2026 · Regular season",
+     "players": "Richie Palacios, Trevor Story, Adley Rutschman, Jonny DeLuca",
+     "description": "Richie Palacios reaches on a fielder's choice out, shortstop Trevor Story to catcher Adley Rutschman. Jonny DeLuca out at home.",
+     "coach_notes": [],
+     "video": "clips/INF11.mp4",
+     "poster": "posters/INF11.jpg",
+     "duration": 16.72,
+     "segments": [
+      {
+       "pos": "SS",
+       "label": "SS: field & throw home",
+       "start": 4.3,
+       "end": 6.2,
+       "confidence": "medium",
+       "note": "Wide shot; SS is small in frame."
+      },
+      {
+       "pos": "C",
+       "label": "C: receive & tag",
+       "start": 6.0,
+       "end": 7.8,
+       "confidence": "high"
+      }
+     ]
     }
    ]
   },
